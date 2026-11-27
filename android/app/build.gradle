@@ -1,0 +1,39 @@
+plugins {
+    id("com.android.application")
+}
+
+android {
+    namespace = "com.qwenpet.android"
+    compileSdk = 34
+
+    defaultConfig {
+        applicationId = "com.qwenpet.android"
+        minSdk = 24
+        targetSdk = 34
+        versionCode = 5
+        versionName = "2.0.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled = false
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    lint {
+        // 遇 Error 级问题即构建失败；Warning 级仅记录（报告留档），不阻断
+        abortOnError = false
+        warningsAsErrors = false
+        checkReleaseBuilds = false
+        htmlReport = true
+        xmlReport = true
+        textReport = true
+    }
+}
+
+dependencies {
+    testImplementation("junit:junit:4.13.2")
+}

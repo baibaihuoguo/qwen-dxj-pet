@@ -1,0 +1,26 @@
+# 本机构建环境与 SDK 路径（不上传）
+local.properties
+build-env.cmd
+
+# 构建产物
+build/
+app/build/
+.gradle/
+build-log.txt
+输出/
+*.apk
+*.aab
+
+# 签名文件（绝不上传）
+*.jks
+*.keystore
+keystore.properties
+
+# 编辑器与系统文件
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# macOS 在移动硬盘上生成的隐藏文件
+._*

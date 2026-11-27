@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">千问大小姐桌宠</string>
+    <string name="app_desc">悬浮在其他应用上的 千问大小姐：拖拽、抛掷、碰撞、点击发声。</string>
+    <string name="count_fmt">同屏数量：%1$d</string>
+    <string name="scale_fmt">大小：%1$d%%</string>
+    <string name="vol_fmt">音量：%1$d</string>
+    <string name="btn_start">请出大小姐</string>
+    <string name="btn_pause">暂停</string>
+    <string name="btn_resume">继续</string>
+    <string name="btn_stop">停止/退出</string>
+    <string name="btn_mute">静音</string>
+    <string name="btn_unmute">取消静音</string>
+    <string name="toast_need_overlay">需要授予悬浮窗权限</string>
+    <string name="toast_started">大小姐已出发（%1$d 只）</string>
+    <string name="toast_stopped">大小姐已收起</string>
+    <string name="toast_notify_ok">通知权限已授予</string>
+    <string name="toast_notify_no">未授予通知权限：大小姐仍可悬浮运行，但前台通知不可见</string>
+    <string name="toast_overlay_revoked">悬浮窗权限已被撤销，大小姐无法显示。</string>
+    <string name="toast_overlay_denied">未授予悬浮窗权限，大小姐无法显示在其他应用上。可在 系统设置→应用→特殊权限→显示在其他应用上层 中手动开启后重试。</string>
+    <string name="toast_no_overlay">无法创建悬浮窗，请检查权限。</string>
+    <string name="noti_title">千问大小姐桌宠运行中</string>
+    <string name="noti_paused">已暂停</string>
+    <string name="noti_open">点击打开面板</string>
+    <string name="act_stop">停止</string>
+</resources>
